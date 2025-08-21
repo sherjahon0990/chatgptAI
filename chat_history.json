@@ -1,0 +1,39 @@
+{
+  "7722612272": [
+    {
+      "user": "G‘ildiraksiz aravacha gorizontal yo‘nalishda doimiy tezlanish \n𝑎\n0\na\n0\n  ​\n\n bilan ildamlayapti. Aravachaning shiftiga uzunligi \n𝑙\nl bo‘lgan ipga massasi \n𝑚\nm lik mayatnik osilgan.\na) Yangi muvozanat burchagini \n𝜃\n0\nθ\n0\n  ​\n\n toping.\nb) Shu holat atrofidagi kichik tebranishlar burchak chastotasini \n𝜔\nω ni toping.",
+      "ai": "a) Yangi muvozanat burchagi θ₀ ni topish uchun quyidagi kuchlar muvozanatini ko'rib chiqamiz. Aravacha tezlanishi tufayli paydo bo'lgan soxta kuch (pseudo-force) va gravitatsiya kuchining ta'sirida mayatnik yangi muvozanat holatga keladi. Kuchlarning gorizontal va vertikal komponentlarini tenglashtirib:\n\n\\[\n\\tan\\theta_0 = \\frac{a_0}{g}\n\\]\n\nNatija:  \n\\[\n\\theta_0 = \\arctan\\left(\\frac{a_0}{g}\\right)\n\\]\n\n---\n\nb) Kichik tebranishlarning burchak chastotasi ω ni topish uchun muvozanat atrofidagi qaytaruvchi kuchni hisobga olamiz. Samarali gravitatsiya tezlanishi \\( g_{\\text{eff}} = \\sqrt{g^2 + a_0^2} \\) bo'lib, u atrofidagi tebranishlar uchun oddiy mayatnik formulasi qo'llaniladi:\n\n\\[\n\\omega = \\sqrt{\\frac{g_{\\text{eff}}}{l}} = \\sqrt{\\frac{\\sqrt{g^2 + a_0^2}}{l}}\n\\]\n\nNatija:  \n\\[\n\\omega = \\sqrt{\\frac{\\sqrt{g^2 + a_0^2}}{l}} \\quad \\text{yoki} \\quad \\omega = \\frac{(g^2 + a_0^2)^{1/4}}{\\sqrt{l}}\n\\]\n\n**Javoblar:**  \na) \\(\\boxed{\\theta_0 = \\arctan\\left(\\dfrac{a_0}{g}\\right)}\\)  \nb) \\(\\boxed{\\omega = \\sqrt{\\dfrac{\\sqrt{g^2 + a_0^2}}{l}}}\\)",
+      "lang": "uz"
+    },
+    {
+      "user": "5567199873267+376544272",
+      "ai": "Muammoni yechish uchun ikki raqamni qo'shamiz:\n\n**5.567.199.873.267**  \n**+    376.544.272**  \n____________________  \n**= 5.567.576.417.539**\n\n**Qo'shish tartibi:**  \n1. Raqamlarni o'ng tomondan boshlab, har bir raqamni ustma-ust qo'yamiz.  \n2. Birlar, o'nlar, yuzlar xonalarini alohida qo'shamiz.  \n3. Agar yig'indi 10 dan katta yoki teng bo'lsa, keyingi xonaga \"1\" qo'shamiz.  \n\n\n**Aniq javob:**   \n`5.567.199.873.267 + 376.544.272 = 5.567.576.417.539`  \n\n_(Hisoblashni tekshirish uchun standart arifmetik qoidalar yoki kalkulyatordan foydalanish mumkin.)_",
+      "lang": "uz"
+    },
+    {
+      "user": "html nima",
+      "ai": "HTML (HyperText Markup Language) — veb-sahifalar yaratish uchun ishlatiladigan **belgilash tili**. U veb-sahifaning asosiy tuzilishini (sarlavhalar, paragraflar, roʻyxatlar, rasmlar, havolalar va boshqalar) aniqlaydi.\n\n### Asosiy xususiyatlari:\n1. **Teglar (Tags):** HTML `<html>`, `<head>`, `<body>`, `<h1>`, `<p>`, `<a>` kabi teglardan foydalanadi. Har bir teg maʼlum bir kontentni strukturalash uchun ishlatiladi.  \n   Misol:  \n   ```html\n   <h1>Salom Dunyo!</h1>\n   <p>Bu mening birinchi veb-sahifam.</p>\n   ```\n\n2. **Veb-brauzerlar uchun:** HTML kodini brauzerlar oʻqiydi va foydalanuvchiga matn, rasm, video kabi elementlarni koʻrsatadi.\n\n3. **Statik til:** HTML dasturlash tili emas, balki kontentni belgilash tili. U dinamik funksiyalar (masalan, hisoblash) uchun JavaScript yordamiga muhtoj.\n\n4. **CSS va JS bilan integratsiya:** HTML koʻpincha CSS (stil berish) va JavaScript (interaktivlik) bilan birga ishlatiladi.\n\n🌐 **Misol:** Har qanday veb-saytning manbasini koʻring (masalan, brauzerda `CTRL+U` tugmalarini bosib), u yerda HTML kodini koʻrasiz.\n\nHTML — **veb-texnologiyalarning asosi** hisoblanadi!",
+      "lang": "uz"
+    },
+    {
+      "user": "kino bot  uchun kod",
+      "ai": "Kino bot yaratish uchun Python dasturlash tilidan foydalanish mumkin. Quyida kinolar haqida ma'lumot qidiruvchi oddiy bot kodi:\n\n```python\nimport requests\n\ndef get_movie_info(title):\n    api_key = \"OMDB_API_KEY\"  # O'z OMDB API kalitingizni qo'ying\n    base_url = \"http://www.omdbapi.com/\"\n    \n    params = {\n        \"t\": title,\n        \"apikey\": api_key,\n        \"r\": \"json\"\n    }\n    \n    response = requests.get(base_url, params=params)\n    data = response.json()\n    \n    if data.get(\"Response\") == \"True\":\n        return f\"\"\"\n        📽 {data['Title']} ({data['Year']})\n        ⭐ Reyting: {data['imdbRating']}\n        🕒 Davomiylik: {data['Runtime']}\n        🎭 Janr: {data['Genre']}\n        📖 Syujet: {data['Plot']}\n        \"\"\"\n    else:\n        return \"Kino topilmadi 😕\"\n\nprint(\"Kino qidiruv botiga xush kelibsiz!\")\nwhile True:\n    question = input(\"\\nQanday kino haqida ma'lumot kerak? (Chiqish uchun 'stop' deb yozing)\\n> \")\n    if question.lower() == 'stop':\n        break\n    print(get_movie_info(question))\n```\n\n**Ishlatish uchun:**\n1. `pip install requests` buyrug'i orqali kerakli kutubxonani o'rnatib oling\n2. OMDB API uchun bepul kalit olish uchun omdbapi.com saytida ro'yxatdan o'ting\n3. Olingan API kalitni kodga qo'shing\n\n**Imkoniyatlar:**\n- Kino nomini yozib ma'lumot olish\n- IMDb reytingi\n- Syujet va boshqa asosiy ma'lumotlar\n- To'g'ridan-to'g'ri API bilan ishlash\n\n**Yanada rivojlantirish uchun qo'shish mumkin:**\n1. Telegram yoki Discord integratsiyasi\n2. Kinolar solishtirish funksiyasi\n3. Treylerlar bilan ishlash\n4. Kinolar reytingi va sharhlari\n5. MongoDB yoki SQLite bilan ma'lumotlar bazasi integratsiyasi\n\nBotni ishga tushirishdan oldin API kalitni to'g'ri kiritganligingizni tekshiring. Kodingizni GitHubga joylasangiz, .gitignore faylida API kalitni yashirishni unutmang.",
+      "lang": "uz"
+    },
+    {
+      "user": "sen kimsan",
+      "ai": "Men OpenAI tomonidan ishlab chiqilgan sun'iy intellekt dasturi — ChatGPT. Mening vazifam foydalanuvchilarga turli savol va vazifalarda yordamlashishdir. Mening bilimlarim 2024-yil iyul oyigacha bo'lgan ma'lumotlar asosida shakllantirilgan. Matematikadan dasturlashgacha, til tarjimasidan tadqiqot yordamigacha ko'plab sohalarda xizmat qilishga tayyorman.",
+      "lang": "uz"
+    },
+    {
+      "user": "sen kimsan",
+      "ai": "🤖 Men Qahhorov Sherjahon tomonidan yaratilgan AI botman.",
+      "lang": "uz"
+    },
+    {
+      "user": "sen kimsan",
+      "ai": "🤖 Men QAXXOROV ZIKRULOH tomonidan yaratilgan AI botman.",
+      "lang": "uz"
+    }
+  ]
+}
